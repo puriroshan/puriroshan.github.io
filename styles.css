@@ -400,3 +400,14 @@ details p {
   color: var(--muted);
   font-size: 0.9375rem;
 }
+
+.see-also {
+  margin: 0 0 0.5rem;
+  font-family: var(--sans);
+  font-size: 0.9375rem;
+}
+
+.links strong {
+  color: var(--text);
+  font-weight: 600;
+}
