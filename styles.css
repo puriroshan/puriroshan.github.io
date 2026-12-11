@@ -101,8 +101,8 @@ a:focus-visible {
 
 .layout {
   display: grid;
-  grid-template-columns: 15rem minmax(0, 1fr);
-  gap: 4rem;
+  grid-template-columns: 12rem minmax(0, 1fr);
+  gap: 3.5rem;
   padding-top: 3rem;
 }
 
@@ -111,15 +111,12 @@ a:focus-visible {
 }
 
 .profile {
-  position: sticky;
-  top: 5.5rem;
   align-self: start;
 }
 
 .portrait {
   display: block;
-  width: 100%;
-  max-width: 15rem;
+  width: 9rem;
   height: auto;
   aspect-ratio: 4 / 5;
   object-fit: cover;
@@ -127,15 +124,16 @@ a:focus-visible {
 }
 
 h1 {
-  font-size: 1.75rem;
+  font-size: 1.4rem;
   font-weight: 600;
-  line-height: 1.15;
-  margin: 1.25rem 0 0.5rem;
+  line-height: 1.2;
+  margin: 1rem 0 0.4rem;
 }
 
 .position {
-  margin: 0 0 1rem;
+  margin: 0 0 0.75rem;
   color: var(--muted);
+  font-size: 0.9375rem;
   line-height: 1.5;
 }
 
@@ -306,14 +304,13 @@ details p {
   }
 
   .profile {
-    position: static;
     display: flex;
     gap: 1.25rem;
     align-items: center;
   }
 
   .portrait {
-    width: 8.5rem;
+    width: 6.5rem;
     flex-shrink: 0;
   }
 
@@ -339,13 +336,8 @@ details p {
     font-size: 0.875rem;
   }
 
-  .profile {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
   .portrait {
-    width: 8rem;
+    width: 6rem;
   }
 
   h2 {
