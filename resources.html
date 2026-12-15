@@ -2,106 +2,136 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Resources | Roshan Puri</title>
-    <meta name="theme-color" content="#ffffff" />
-    <link rel="stylesheet" href="styles.css?v=20261211d" />
+    <meta
+      name="description"
+      content="Resources page for Roshan Puri with reading lists, data and code references, and research tools."
+    />
+    <meta name="theme-color" content="#f6f2ea" />
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header class="site-header">
-      <div class="container header-inner">
-        <a class="site-name" href="index.html">Roshan Puri</a>
-        <nav class="site-nav" aria-label="Main">
-          <a href="index.html#research">Research</a>
-          <a href="index.html#teaching">Teaching</a>
-          <a href="resources.html">Resources</a>
-          <a href="CV_RP.pdf">CV</a>
-          <a href="index.html#contact">Contact</a>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="site-shell">
+      <header class="site-header">
+        <div class="brand-block">
+          <p class="eyebrow">Academic Profile</p>
+          <div class="profile-tabs" aria-label="Primary">
+            <a href="index.html">Research</a>
+            <a href="teaching.html">Teaching</a>
+            <a class="is-current" href="resources.html">Resources</a>
+          </div>
+        </div>
+
+        <nav class="site-nav" aria-label="Section navigation">
+          <a href="#top">Overview</a>
+          <a href="#reading-list">Reading List</a>
+          <a href="#research-materials">Data and Code</a>
+          <a href="#research-materials">Tools</a>
+          <a href="#links">Links</a>
         </nav>
-      </div>
-    </header>
+      </header>
 
-    <main class="container narrow">
-      <h1 class="page-title">Resources</h1>
-      <p class="page-note">
-        Tools, data, and teaching materials made by other researchers that I
-        find useful. Each entry links to the original source and credits its
-        creator.
-      </p>
-      <p class="see-also"><a href="deadlines.html">Grant and conference deadlines &rarr;</a></p>
+      <main class="page-main" id="main">
+        <section class="page-hero reveal" id="top" aria-labelledby="resources-title">
+          <div class="page-header-copy">
+            <p class="page-kicker">Resources</p>
+            <h1 class="page-title" id="resources-title">Research Resources</h1>
+            <p class="page-intro">
+              This page will gather readings, data and code references, field
+              resources, and methodological materials relevant to environmental,
+              water, agricultural, and recreation economics.
+            </p>
+          </div>
 
-      <h2>Data</h2>
-      <ul class="links">
-        <li><a href="https://github.com/toddrjones/datasets">Free datasets for research</a> <span>Curated by Todd Jones</span></li>
-        <li><a href="https://brazildatacommons.com.br">Brazil Data Commons</a> <span>Federal University of Minas Gerais. Brazilian official data from many agencies in one place</span></li>
-        <li><a href="https://centralbanktexts.github.io">Central bank texts</a> <span><a href="https://x.com/Benchimolium/status/2054130507265298734">@Benchimolium</a></span></li>
-      </ul>
+          <aside class="page-aside" aria-label="Resources overview">
+            <div class="panel-card">
+              <p class="panel-label">Resource Library</p>
+              <p class="panel-text">Curated materials in development</p>
+              <p class="panel-note">
+                Additional references, links, and notes will be added here as
+                the collection grows.
+              </p>
+            </div>
+          </aside>
+        </section>
 
-      <h2>Econometrics and methods</h2>
-      <ul class="links">
-        <li><a href="https://credible-answers.github.io/did_book/">Causal Inference with Differences-in-Differences</a> <span>Cl&eacute;ment de Chaisemartin and Xavier D'Haultf&oelig;uille. Free online version of the textbook</span></li>
-        <li><a href="https://amandakweiss.com/did">Difference-in-differences slides</a> <span>Amanda Weiss</span></li>
-        <li><a href="https://diddigest.xyz/p/a-field-guide-to-missing-data-part-50f">A field guide to missing data</a> <span>DiD Digest</span></li>
-        <li><a href="https://mattblackwell.github.io/gov2002-book/">Gov 2002 book</a> <span>Matt Blackwell</span></li>
-        <li><a href="https://uriel278.github.io/tutorials-cp/conformal-regression.html">Conformal regression tutorial</a> <span><a href="https://x.com/Paula_Moraga_">@Paula_Moraga_</a></span></li>
-        <li><a href="https://www.math.cmu.edu/users/ttkocz/teaching/1920/prob-grad-notes.pdf">Graduate probability notes</a> <span>Tomasz Tkocz, Carnegie Mellon</span></li>
-        <li><a href="https://gwthomas.github.io/docs/math4ml.pdf">Mathematics for machine learning</a> <span>Garrett Thomas</span></li>
-        <li><a href="https://greenteapress.com/wp/think-bayes/">Think Bayes</a> <span>Allen B. Downey, free book</span></li>
-        <li><a href="https://www.edx.org/course/data-science-probability">Data Science: Probability</a> <span>HarvardX course</span></li>
-        <li><a href="https://github.com/kuleshov/cornell-cs5785-2020-applied-ml">Applied machine learning course</a> <span>Volodymyr Kuleshov, Cornell CS 5785</span></li>
-        <li><a href="https://christophmolnar.com/books/">Modeling Mindsets</a> <span>Christoph Molnar</span></li>
-      </ul>
+        <section class="section reveal" id="reading-list" aria-labelledby="reading-list-title">
+          <div class="section-heading">
+            <p class="section-index">01</p>
+            <h2 id="reading-list-title">Reading List</h2>
+          </div>
 
-      <h2>Coding</h2>
-      <ul class="links">
-        <li><a href="https://www.stata.com/flyers/stata-cheat-sheets/">Stata cheat sheets</a> <span>StataCorp</span></li>
-        <li><a href="https://toddrjones.com/quickstatatips/">Quick Stata tips</a> <span>Todd Jones</span></li>
-        <li><a href="https://pyecon.org">PyEcon</a> <span><a href="https://x.com/CavaliereGiu/status/1717895633552424967">@CavaliereGiu</a></span></li>
-        <li><a href="https://walker-data.com/posts/pygris-arcgis/">pygris and ArcGIS</a> <span>Kyle Walker</span></li>
-        <li><a href="https://github.com/GeostatsGuy">Python numerical demos</a> <span>Michael Pyrcz</span></li>
-        <li><a href="https://cs50.harvard.edu/python/2022/">CS50's Introduction to Programming with Python</a> <span>Harvard, free course</span></li>
-        <li><a href="https://missing.csail.mit.edu">The Missing Semester of Your CS Education</a> <span>MIT</span></li>
-      </ul>
+          <div class="section-content page-stack">
+            <div class="support-card">
+              <h3>Reading List</h3>
+              <p>Curated readings and references will be added here.</p>
+            </div>
+          </div>
+        </section>
 
-      <h2>Teaching</h2>
-      <ul class="links">
-        <li><a href="https://classperiment.com/en">Classperiment</a> <span>Students run classic experiments on their own devices during class, then discuss the results</span></li>
-        <li><a href="https://www.dropbox.com/scl/fi/33cl9w9gib870ro2p2nbr/calculus_in_economics.pdf">Calculus in economics</a> <span>Oleg Itskhoki. Slides for a high-school lecture</span></li>
-      </ul>
+        <section class="section reveal" id="research-materials" aria-labelledby="resource-categories-title">
+          <div class="section-heading">
+            <p class="section-index">02</p>
+            <h2 id="resource-categories-title">Research Materials</h2>
+          </div>
 
-      <h2>Writing and presenting</h2>
-      <ul class="links">
-        <li><a href="https://oliverwkim.com/Research-Tips/">Research tips</a> <span>Oliver Kim</span></li>
-        <li><a href="https://paulgp.github.io/beamer_tips.html">Beamer tips</a> <span>Paul Goldsmith-Pinkham</span></li>
-        <li><a href="https://frediedidier.github.io/TeXugo">TeXugo</a> <span>Fredie Didier. LaTeX editor built for writing economics papers</span></li>
-        <li><a href="https://pachterlab.github.io/Manimble">Manimble</a> <span>Pachter Lab. Free, open-source slide editor</span></li>
-        <li><a href="https://github.com/ethanweber/posterskill">posterskill</a> <span>Ethan Weber</span></li>
-        <li><a href="https://academy.posit.co/introduction-to-quarto">Introduction to Quarto</a> <span>Posit, free course</span></li>
-      </ul>
+          <div class="section-content resource-grid">
+            <article class="resource-card">
+              <h3>Data and Code</h3>
+              <p>Selected datasets, code references, and tools will be posted here.</p>
+            </article>
+            <article class="resource-card">
+              <h3>Research Tools</h3>
+              <p>Software, workflows, and methodological references are in development.</p>
+            </article>
+            <article class="resource-card">
+              <h3>Environmental and Water Economics Resources</h3>
+              <p>Curated readings and references will be added here.</p>
+            </article>
+            <article class="resource-card">
+              <h3>Public Lands and Recreation Resources</h3>
+              <p>Additional materials are in development.</p>
+            </article>
+            <article class="resource-card">
+              <h3>Teaching and Methods Notes</h3>
+              <p>Selected notes, references, and supporting materials will be posted here.</p>
+            </article>
+            <article class="resource-card">
+              <h3>Field Resources</h3>
+              <p>Links and practical field references will be added here over time.</p>
+            </article>
+          </div>
+        </section>
 
-      <h2>AI tools for research</h2>
-      <ul class="links">
-        <li><a href="https://velikov-mihail.github.io/ai-econ-wiki/">AI for economists wiki</a> <span>Mihail Velikov</span></li>
-        <li><a href="https://ai-mba.io/tutorials/ai-agents-for-economics-research">AI agents for economics research</a> <span>Aniket Panjwani</span></li>
-        <li><a href="https://github.com/ballesterogh/A-Practitioner-s-Guide-to-Agentic-AI-tools">A practitioner's guide to agentic AI tools</a> <span><a href="https://x.com/ballesterogh/status/2048896155258433680">@ballesterogh</a></span></li>
-        <li><a href="https://github.com/Vivid-Insights/human-agentic-data-analysis">Human-agentic data analysis</a> <span>Vivid Insights</span></li>
-        <li><a href="https://github.com/aspi6246/Claude-Code-Presentation">Claude Code presentation</a> <span><a href="https://x.com/mehmetsongur_/status/2055964552521539651">@mehmetsongur_</a></span></li>
-        <li><a href="https://github.com/lishix520/academic-paper-skills">Academic paper skills</a> <span><a href="https://x.com/tom_doerr/status/2051762517731409937">@tom_doerr</a></span></li>
-        <li><a href="https://github.com/Ingar30/reviewer">reviewer</a> <span><a href="https://x.com/JeremyNguyenPhD/status/2121200381317570777">@JeremyNguyenPhD</a></span></li>
-        <li><a href="https://github.com/dwzhu-pku/PaperBanana">PaperBanana</a> <span><a href="https://x.com/mlemoglie/status/2119007302279667988">@mlemoglie</a></span></li>
-        <li><a href="https://blog.thecoatlessprofessor.com/posts/introducing-webrarian/">Webrarian</a> <span>The Coatless Professor</span></li>
-        <li><a href="https://paperclip.gxl.ai/evidence-api">Paperclip evidence API</a> <span><a href="https://x.com/james_y_zou">@james_y_zou</a></span></li>
-      </ul>
+        <section class="section reveal" id="links" aria-labelledby="notes-title">
+          <div class="section-heading">
+            <p class="section-index">03</p>
+            <h2 id="notes-title">Notes / References / Links</h2>
+          </div>
 
-      <h2>Careers and funding</h2>
-      <ul class="links">
-        <li><a href="https://econphdplacements.com">Econ PhD placements</a> <span><a href="https://x.com/pablogguz_">@pablogguz_</a></span></li>
-        <li><a href="https://www.nber.org/calls-papers-and-proposals">NBER calls for papers and grant proposals</a> <span>National Bureau of Economic Research</span></li>
-      </ul>
-    </main>
+          <div class="section-content page-grid-compact">
+            <div class="support-card">
+              <h3>Reference Notes</h3>
+              <p>Additional materials are in development.</p>
+            </div>
+            <div class="support-card">
+              <h3>Link Collections</h3>
+              <p>Curated external links and topical references will be posted here.</p>
+            </div>
+          </div>
+        </section>
+      </main>
 
-    <footer class="site-footer">
-      <div class="container">Last updated December 2026</div>
-    </footer>
+      <footer class="site-footer">
+        <p>Roshan Puri</p>
+        <p>Updated April 2026</p>
+        <p>Resources</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
   </body>
 </html>
